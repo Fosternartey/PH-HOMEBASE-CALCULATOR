@@ -1,0 +1,107 @@
+/* ===== Container ===== */
+.calculator-container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(65, 105, 225, 0.15);
+  border-top: 6px solid royalblue;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Title ===== */
+.calculator-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: royalblue;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* ===== Labels ===== */
+.calculator-label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+  color: #333;
+}
+
+/* ===== Inputs ===== */
+.calculator-input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #d3d3d3;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.calculator-input:focus {
+  border-color: royalblue;
+  box-shadow: 0 0 6px rgba(65, 105, 225, 0.3);
+  outline: none;
+}
+
+/* ===== Results Section ===== */
+.calculator-results {
+  margin-top: 20px;
+}
+
+.calculator-subtitle {
+  color: royalblue;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* ===== Table ===== */
+.calculator-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.calculator-table th {
+  background-color: royalblue;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.calculator-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.calculator-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.calculator-table tr:hover {
+  background-color: #eef4ff;
+  transition: background 0.2s;
+}
+
+/* ===== Button (Optional, if you add one later) ===== */
+.calculator-button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: royalblue;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.calculator-button:hover {
+  background-color: #2a4dbd;
+}
